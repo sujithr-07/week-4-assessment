@@ -1,0 +1,6 @@
+Test,Prompt,Result,Rating
+Summarisation,Summarise paragraph,Correct summary,5
+Classification,Classify message,Complaint,5
+Extraction,Extract details,Correct JSON,5
+Translation,Translate to Tamil,Correct translation,5
+Code Generation,Write Python code,Correct code,5
