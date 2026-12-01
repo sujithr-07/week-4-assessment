@@ -1,2 +1,6 @@
 tiktoken
 pandas
+numpy
+matplotlib
+transformers
+torch
