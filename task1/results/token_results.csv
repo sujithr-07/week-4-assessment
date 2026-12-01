@@ -1,0 +1,6 @@
+Text,Words,Tokens,Words_Per_Token
+Sentence,6,8,0.75
+Paragraph,20,24,0.833
+Page,350,402,0.871
+JSON,1,20,0.05
+Tamil,4,53,0.075
