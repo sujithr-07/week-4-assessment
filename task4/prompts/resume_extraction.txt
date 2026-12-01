@@ -1,0 +1,16 @@
+
+Extract the candidate's information.
+
+Required fields:
+- name: string
+- skills: array of strings
+- years_experience: integer
+
+Do not invent information.
+If a value is missing, use an empty name,
+an empty skills array, or zero years.
+
+Return only valid JSON.
+
+Resume:
+{resume}

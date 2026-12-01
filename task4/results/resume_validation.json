@@ -1,0 +1,174 @@
+{
+    "plain": {
+        "invalid_outputs": 0,
+        "total": 5,
+        "valid_outputs": 5,
+        "details": [
+            {
+                "resume_id": "R01",
+                "output": {
+                    "name": "John Smith",
+                    "skills": [
+                        "Python",
+                        "Django",
+                        "Flask",
+                        "SQL",
+                        "REST APIs"
+                    ],
+                    "years_experience": 5
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R02",
+                "output": {
+                    "name": "Sarah Johnson",
+                    "skills": [
+                        "Excel",
+                        "SQL",
+                        "Power BI",
+                        "Python"
+                    ],
+                    "years_experience": 3
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R03",
+                "output": {
+                    "name": "Michael Brown",
+                    "skills": [
+                        "Java",
+                        "Spring Boot",
+                        "Docker",
+                        "Kubernetes",
+                        "AWS"
+                    ],
+                    "years_experience": 8
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R04",
+                "output": {
+                    "name": "Emily Davis",
+                    "skills": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript",
+                        "React",
+                        "TypeScript"
+                    ],
+                    "years_experience": 2
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R05",
+                "output": {
+                    "name": "David Wilson",
+                    "skills": [
+                        "Python",
+                        "TensorFlow",
+                        "PyTorch",
+                        "Scikit-learn",
+                        "NLP"
+                    ],
+                    "years_experience": 6
+                },
+                "valid": true,
+                "correct": true
+            }
+        ]
+    },
+    "json": {
+        "invalid_outputs": 0,
+        "total": 5,
+        "valid_outputs": 5,
+        "details": [
+            {
+                "resume_id": "R01",
+                "output": {
+                    "name": "John Smith",
+                    "skills": [
+                        "Python",
+                        "Django",
+                        "Flask",
+                        "SQL",
+                        "REST APIs"
+                    ],
+                    "years_experience": 5
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R02",
+                "output": {
+                    "name": "Sarah Johnson",
+                    "skills": [
+                        "Excel",
+                        "SQL",
+                        "Power BI",
+                        "Python"
+                    ],
+                    "years_experience": 3
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R03",
+                "output": {
+                    "name": "Michael Brown",
+                    "skills": [
+                        "Java",
+                        "Spring Boot",
+                        "Docker",
+                        "Kubernetes",
+                        "AWS"
+                    ],
+                    "years_experience": 8
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R04",
+                "output": {
+                    "name": "Emily Davis",
+                    "skills": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript",
+                        "React",
+                        "TypeScript"
+                    ],
+                    "years_experience": 2
+                },
+                "valid": true,
+                "correct": true
+            },
+            {
+                "resume_id": "R05",
+                "output": {
+                    "name": "David Wilson",
+                    "skills": [
+                        "Python",
+                        "TensorFlow",
+                        "PyTorch",
+                        "Scikit-learn",
+                        "NLP"
+                    ],
+                    "years_experience": 6
+                },
+                "valid": true,
+                "correct": true
+            }
+        ]
+    }
+}

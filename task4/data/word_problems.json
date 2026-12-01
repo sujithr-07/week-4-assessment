@@ -1,0 +1,28 @@
+
+[
+  {
+    "problem_id": "W01",
+    "problem": "A shop has 20 apples and sells 7. How many apples remain?",
+    "expected_answer": "13"
+  },
+  {
+    "problem_id": "W02",
+    "problem": "A train travels 60 km per hour for 3 hours. What distance does it cover?",
+    "expected_answer": "180 km"
+  },
+  {
+    "problem_id": "W03",
+    "problem": "Sarah has 5 boxes with 12 books each. How many books does she have?",
+    "expected_answer": "60"
+  },
+  {
+    "problem_id": "W04",
+    "problem": "A product costs Rs. 800 and has a 25 percent discount. What is its final price?",
+    "expected_answer": "Rs. 600"
+  },
+  {
+    "problem_id": "W05",
+    "problem": "A class has 40 students. 60 percent are girls. How many boys are there?",
+    "expected_answer": "16"
+  }
+]

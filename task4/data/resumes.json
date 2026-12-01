@@ -1,0 +1,48 @@
+
+[
+  {
+    "resume_id": "R01",
+    "resume": "John Smith is a Python developer with 5 years of experience. He has worked with Python, Django, Flask, SQL, and REST APIs.",
+    "expected": {
+      "name": "John Smith",
+      "skills": ["Python", "Django", "Flask", "SQL", "REST APIs"],
+      "years_experience": 5
+    }
+  },
+  {
+    "resume_id": "R02",
+    "resume": "Sarah Johnson is a data analyst with 3 years of experience using Excel, SQL, Power BI, and Python.",
+    "expected": {
+      "name": "Sarah Johnson",
+      "skills": ["Excel", "SQL", "Power BI", "Python"],
+      "years_experience": 3
+    }
+  },
+  {
+    "resume_id": "R03",
+    "resume": "Michael Brown has 8 years of experience in software engineering. His technical skills include Java, Spring Boot, Docker, Kubernetes, and AWS.",
+    "expected": {
+      "name": "Michael Brown",
+      "skills": ["Java", "Spring Boot", "Docker", "Kubernetes", "AWS"],
+      "years_experience": 8
+    }
+  },
+  {
+    "resume_id": "R04",
+    "resume": "Emily Davis is a frontend developer with 2 years of professional experience. She works with HTML, CSS, JavaScript, React, and TypeScript.",
+    "expected": {
+      "name": "Emily Davis",
+      "skills": ["HTML", "CSS", "JavaScript", "React", "TypeScript"],
+      "years_experience": 2
+    }
+  },
+  {
+    "resume_id": "R05",
+    "resume": "David Wilson is a machine learning engineer with 6 years of experience. He specializes in Python, TensorFlow, PyTorch, Scikit-learn, and NLP.",
+    "expected": {
+      "name": "David Wilson",
+      "skills": ["Python", "TensorFlow", "PyTorch", "Scikit-learn", "NLP"],
+      "years_experience": 6
+    }
+  }
+]

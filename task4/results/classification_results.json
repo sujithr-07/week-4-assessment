@@ -1,0 +1,612 @@
+{
+    "summary": {
+        "classification_v1.txt": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 86.67
+        },
+        "classification_v2.txt": {
+            "correct": 11,
+            "total": 15,
+            "accuracy": 73.33
+        },
+        "classification_v3.txt": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 80.0
+        }
+    },
+    "details": {
+        "classification_v1.txt": [
+            {
+                "ticket_id": "T01",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T01",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T02",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T02",
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T03",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T03",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T04",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T04",
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T05",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T05",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T06",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T06",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T07",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T07",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T08",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T08",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T09",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T09",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T10",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T10",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T11",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T11",
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T12",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T12",
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T13",
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T13",
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T14",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T14",
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T15",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T15",
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            }
+        ],
+        "classification_v2.txt": [
+            {
+                "ticket_id": "T01",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T01",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T02",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T02",
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T03",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T03",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T04",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T04",
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T05",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T05",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T06",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T06",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T07",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T07",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T08",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T08",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T09",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T09",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T10",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T10",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T11",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T11",
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T12",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T12",
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T13",
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T13",
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T14",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T14",
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T15",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T15",
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": false
+            }
+        ],
+        "classification_v3.txt": [
+            {
+                "ticket_id": "T01",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T01",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T02",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T02",
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T03",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T03",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T04",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T04",
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T05",
+                "expected": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T05",
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T06",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T06",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T07",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T07",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T08",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T08",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T09",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T09",
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T10",
+                "expected": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T10",
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T11",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T11",
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": false
+            },
+            {
+                "ticket_id": "T12",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "predicted": {
+                    "ticket_id": "T12",
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T13",
+                "expected": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "predicted": {
+                    "ticket_id": "T13",
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T14",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T14",
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true
+            },
+            {
+                "ticket_id": "T15",
+                "expected": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "predicted": {
+                    "ticket_id": "T15",
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": false
+            }
+        ]
+    }
+}

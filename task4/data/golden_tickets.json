@@ -1,0 +1,123 @@
+
+[
+  {
+    "ticket_id": "T01",
+    "ticket": "I was charged twice for my subscription.",
+    "expected": {
+      "category": "Billing",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T02",
+    "ticket": "Please send me an invoice for last month.",
+    "expected": {
+      "category": "Billing",
+      "priority": "Low"
+    }
+  },
+  {
+    "ticket_id": "T03",
+    "ticket": "My refund has not arrived after 10 days.",
+    "expected": {
+      "category": "Billing",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T04",
+    "ticket": "I want to upgrade my current payment plan.",
+    "expected": {
+      "category": "Billing",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T05",
+    "ticket": "My credit card payment keeps getting declined.",
+    "expected": {
+      "category": "Billing",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T06",
+    "ticket": "The application crashes whenever I log in.",
+    "expected": {
+      "category": "Technical",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T07",
+    "ticket": "The dashboard takes too long to load.",
+    "expected": {
+      "category": "Technical",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T08",
+    "ticket": "I cannot upload PDF files.",
+    "expected": {
+      "category": "Technical",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T09",
+    "ticket": "The export button is not working.",
+    "expected": {
+      "category": "Technical",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T10",
+    "ticket": "The application displays a blank screen.",
+    "expected": {
+      "category": "Technical",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T11",
+    "ticket": "I forgot my account password.",
+    "expected": {
+      "category": "Account",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T12",
+    "ticket": "Please change my registered email address.",
+    "expected": {
+      "category": "Account",
+      "priority": "Low"
+    }
+  },
+  {
+    "ticket_id": "T13",
+    "ticket": "My account has been locked after multiple attempts.",
+    "expected": {
+      "category": "Account",
+      "priority": "High"
+    }
+  },
+  {
+    "ticket_id": "T14",
+    "ticket": "I want to delete my account permanently.",
+    "expected": {
+      "category": "Account",
+      "priority": "Medium"
+    }
+  },
+  {
+    "ticket_id": "T15",
+    "ticket": "I cannot verify my phone number.",
+    "expected": {
+      "category": "Account",
+      "priority": "Medium"
+    }
+  }
+]

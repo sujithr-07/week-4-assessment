@@ -1,0 +1,37 @@
+
+You are an expert support ticket classifier.
+
+Allowed categories:
+Billing, Technical, Account.
+
+Allowed priorities:
+Low, Medium, High.
+
+Learn from these examples:
+
+Ticket: I was charged twice for my subscription.
+Output: {"category":"Billing","priority":"High"}
+
+Ticket: Please send me my monthly invoice.
+Output: {"category":"Billing","priority":"Low"}
+
+Ticket: The application crashes whenever I log in.
+Output: {"category":"Technical","priority":"High"}
+
+Rules:
+- Select exactly one category and priority.
+- High means critical or urgent.
+- Medium means significant inconvenience.
+- Low means routine requests.
+- Follow the examples.
+- Return JSON only.
+
+Required output:
+{
+  "ticket_id": "T01",
+  "category": "Billing",
+  "priority": "High"
+}
+
+Ticket ID: {ticket_id}
+Ticket: {ticket}

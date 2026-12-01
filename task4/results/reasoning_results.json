@@ -1,0 +1,76 @@
+{
+    "plain": {
+        "correct": 4,
+        "total": 5,
+        "accuracy": 80.0,
+        "details": [
+            {
+                "problem_id": "W01",
+                "expected": "13",
+                "output": "13",
+                "correct": true
+            },
+            {
+                "problem_id": "W02",
+                "expected": "180 km",
+                "output": "180 km",
+                "correct": true
+            },
+            {
+                "problem_id": "W03",
+                "expected": "60",
+                "output": "60",
+                "correct": true
+            },
+            {
+                "problem_id": "W04",
+                "expected": "Rs. 600",
+                "output": "600",
+                "correct": false
+            },
+            {
+                "problem_id": "W05",
+                "expected": "16",
+                "output": "16",
+                "correct": true
+            }
+        ]
+    },
+    "step_instruction": {
+        "correct": 3,
+        "total": 5,
+        "accuracy": 60.0,
+        "details": [
+            {
+                "problem_id": "W01",
+                "expected": "13",
+                "output": "**Solution**\n\nThe shop starts with 20 apples. It sells 7 of them.\n\nRemaining apples = initial apples – apples sold  \n\\(= 20 - 7 = 13\\).\n\n**Answer:** 13 apples remain.",
+                "correct": true
+            },
+            {
+                "problem_id": "W02",
+                "expected": "180 km",
+                "output": "**Solution**\n\nThe distance covered by an object moving at a constant speed is\n\n\\[\n\\text{distance} = \\text{speed} \\times \\text{time}.\n\\]\n\nHere  \n\n- Speed = \\(60\\ \\text{km/h}\\)  \n- Time = \\(3\\ \\text{h}\\)\n\n\\[\n\\text{distance}=60\\ \\text{km/h} \\times 3\\ \\text{h}=180\\ \\text{km}.\n\\]\n\n**Answer:** The train covers **180 km**.",
+                "correct": false
+            },
+            {
+                "problem_id": "W03",
+                "expected": "60",
+                "output": "**Step‑by‑step calculation**\n\n1. Identify the numbers:\n   - Number of boxes = 5  \n   - Books per box = 12  \n\n2. Multiply the two quantities to get the total number of books:  \n\n\\[\n\\text{Total books} = 5 \\times 12 = 60\n\\]\n\n**Check:**  \nIf each of the 5 boxes holds 12 books, then \\(5 \\times 10 = 50\\) and \\(5 \\times 2 = 10\\); adding them gives \\(50 + 10 = 60\\). The calculation is consistent.\n\n**Answer:** Sarah has **60 books**.",
+                "correct": true
+            },
+            {
+                "problem_id": "W04",
+                "expected": "Rs. 600",
+                "output": "**Step 1: Find the discount amount**  \n\\(25\\%\\) of Rs 800  \n\\[\n\\text{Discount} = 0.25 \\times 800 = 200 \\text{ rupees}\n\\]\n\n**Step 2: Subtract the discount from the original price**  \n\\[\n\\text{Final price} = 800 - 200 = 600 \\text{ rupees}\n\\]\n\n**Answer:** The product’s final price after the 25 % discount is **Rs 600**.",
+                "correct": false
+            },
+            {
+                "problem_id": "W05",
+                "expected": "16",
+                "output": "**Step 1: Find the number of girls**  \n60 % of 40 students = \\(0.60 \\times 40 = 24\\) girls.\n\n**Step 2: Subtract from the total to get boys**  \nBoys = Total students – Girls = \\(40 - 24 = 16\\).\n\n\\[\n\\boxed{16\\text{ boys}}\n\\]",
+                "correct": true
+            }
+        ]
+    }
+}

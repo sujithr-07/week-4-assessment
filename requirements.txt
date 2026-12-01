@@ -4,3 +4,6 @@ numpy
 matplotlib
 transformers
 torch
+openai
+pydantic
+python-dotenv
